@@ -1,234 +1,94 @@
-# Role Management System
+<div align="center">
+  <h1>🛡️ Role-Based Access Control (RBAC) API</h1>
+  <p><i>A robust, scalable, and secure API built with Node.js to handle complex authentication and authorization flows.</i></p>
+  <p>
+    <strong>🔗 Code Repository: </strong>
+    <a href="https://github.com/naveenbiswas-dev/role-based-dashboard">naveenbiswas-dev/role-based-dashboard</a>
+  </p>
+</div>
 
-### Project Overview
+---
 
-A comprehensive Role-Based Access Control (RBAC) system built with React, TailwindCSS and Chakra UI, designed to manage organizational hierarchies, user roles, and departmental structures. The system provides a intuitive interface for managing employee access and organizational resources.
+## 🎯 Project Intent
+In modern applications, managing user access efficiently and securely is critical. This project was built to provide a scalable Role-Based Access Control (RBAC) backend foundation. It solves the challenge of handling hierarchical permissions and dynamic role assignments while ensuring enterprise-grade secure authentication practices.
 
-### Website Link - [Visit Deployed Website](https://hire-me-vrv.vercel.app)
+**Unique Challenge Solved:** Implemented a fully functional JSON Web Token (JWT) based authentication and fully dynamic role & permission management engine from scratch using Express and SQLite. This eliminates the need for expensive third-party identity providers for small-to-medium scaled apps.
 
-### Demo Credentials
-Admin
+## 💻 Tech Stack
+- **Backend:** Node.js, Express.js
+- **Database:** SQLite with Sequelize ORM
+- **Security:** JSON Web Tokens (JWT), bcrypt for password hashing
+- **Testing:** Jest, Supertest
+- **Tools:** npm, Git, Postman
 
-email - admin@vrv.com 
-password - admin123
+## ✨ Key Features
+- **🔒 Secure Authentication:** Complete user registration and login workflows with token-based access and password hashing.
+- **👥 Role Management:** Hierarchical role architecture, custom role creation, and permission configuration.
+- **🛡️ Authorization Engine:** Comprehensive endpoint protection, restricting access based on user roles and permissions dynamically.
+- **✅ Test-Driven:** Extensive test suites built across auth flows, user operations, and edge cases to ensure long-term reliability.
+- **🗂️ Data Integrity:** Relational data mapping using Sequelize ORM to prevent orphaned rows and enforce constraints.
 
-Manager
+## 📸 Screenshots
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f3e509ce-6cc8-4d12-b3e6-3b8fcb321e5f" width="400" alt="Screenshot 1"/>
+  <img src="https://github.com/user-attachments/assets/63fa55ee-8e97-423e-9184-56ff3a5feb45" width="400" alt="Screenshot 2"/>
+  <img src="https://github.com/user-attachments/assets/704a4705-b270-4866-b1bb-086428999876" width="400" alt="Screenshot 3"/>
+  <img src="https://github.com/user-attachments/assets/4b83dd14-14de-43c1-904e-9a30afc15aa0" width="400" alt="Screenshot 4"/>
+</div>
 
-email - manager@vrv.com 
-password - manager123
+<br />
 
-Employee
-
-email - employee@vrv.com 
-password - employee123
-
-
-### Screenshots
-![image](https://github.com/user-attachments/assets/717cd7d2-9aac-4d50-be83-1ecdd2b72948)
-![image](https://github.com/user-attachments/assets/ac87dfb6-8ed3-4fbe-adbf-62ab87474fc4)
-![image](https://github.com/user-attachments/assets/0d88432b-6436-4c94-93bc-6c1e3f58ac89)
-![image](https://github.com/user-attachments/assets/b5ef9443-ee19-4f6b-9f12-666adc477033)
-![image](https://github.com/user-attachments/assets/439aaa82-7c66-434a-bdd7-8c0b1a5818c4)
-
-
-### Tech Stack
-- **Frontend Framework**: React.js with Vite
-- **UI Components**: Chakra UI
-- **Styling**: TailwindCSS
-- **Icons**: Heroicons
-- **Charts**: Recharts
-- **Date Handling**: date-fns
-- **Routing**: React Router DOM
-- **State Management**: React Hooks
-- **Build Tool**: Vite
-- **Package Manager**: npm
-- Made in like 8 hours please have mercy
-
-
-## Run Locally
-
-Clone the project
-
-```bash
-  git clone https://github.com/Deeptanshuu/VRV/
+## 📂 Folder Structure
+```text
+Backend/
+├── config/           # Database and environment configurations
+├── controllers/      # Core business logic (Auth, Roles, Users)
+├── middleware/       # Express HTTP middleware (e.g., JWT Authentication)
+├── models/           # Sequelize ORM schema definitions (User, Role)
+├── routes/           # API endpoint routing definitions
+├── tests/            # Jest & Supertest automated test suites
+└── app.js            # Main application bootstrap
 ```
 
-Go to the project directory
+## 🚀 Installation & Setup
 
-```bash
-  cd VRV/Frontend
-```
+Follow these steps to get the project up and running locally.
 
-Install dependencies
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 
-```bash
-  npm install
-```
+### Steps
 
-Start the frontend
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/naveenbiswas-dev/role-based-dashboard.git
+   cd role-based-dashboard/Backend
+   ```
 
-```bash
-  npm run dev
-```
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-### Key Features
+3. **Configure Environment Variables**
+   Create a `.env` file in the root of the `Backend` directory and define the following variables:
+   ```env
+   PORT=5000
+   JWT_SECRET=your_super_secret_jwt_key
+   ```
 
-## 1. User Management
-- Create, read, update, and delete users
-- Role assignment and department allocation
-- Advanced filtering and search capabilities
-- Status management (Active/Inactive)
-- Responsive design for mobile and desktop
+4. **Run the Application**
+   ```bash
+   # Development Mode
+   npm start
+   
+   # Run Test Suites
+   npm test
+   ```
 
-## 2. Role Management
-- Role creation and modification
-- Permission assignment
-- Hierarchical role structure
-- Permission-based access control
+## 👨‍💻 Author
 
-## 3. Department Management
-- Department creation and modification
-- Budget tracking
-- Employee allocation
-- Department head assignment
-- Location-based organization
-
-## 4. Dashboard & Analytics
-- Interactive analytics dashboard
-- User activity tracking
-- Department overview
-- Budget utilization charts
-- Recent activity logs
-
-
-## 5. Dynamic Permissions
-- Implemented a method to assign or modify permissions for roles.
-- Displayed permissions clearly for ease of understanding and modification.
-
-## 6. Custom API Simulation
-- Mock API calls for CRUD operations on auth, users and roles.
-- Mock Server responses to validate functionality ie user login etc.
-
-
-
-## System Architecture
-
-
-1. **Authentication Flow**
-```javascript
-// Protection of routes
-ProtectedRoute → authService.isAuthenticated() → Route Access/Redirect
-
-// Role-based access
-RoleRoute → authService.hasRole() → Authorized Access/Redirect
-```
-
-2. **Service Layer Pattern**
-```javascript
-// Example: User Service Pattern
-class UserService {
-    async getUsers()      // Read operation
-    async createUser()    // Create operation
-    async updateUser()    // Update operation
-    async deleteUser()    // Delete operation
-    handleError()        // Error handling
-}
-```
-
-3. **Component Communication**
-```
-Parent Component
-    ↓ (Props)
-Child Component
-    ↓ (Events)
-Service Layer
-    ↓ (Data)
-State Management
-```
-
-## Security Architecture
-
-```
-├── Authentication
-│   ├── JWT Token Management (Simulated)
-│   ├── Role Verification
-│   └── Session Handling
-├── Authorization
-│   ├── Role-Based Access Control
-│   ├── Permission Management
-│   └── Route Protection
-└── Data Security
-    ├── Input Validation
-    ├── Error Handling
-    └── Secure Storage
-```
-
-## UI Architecture
-
-```
-Layout (Layout.jsx)
-├── Header (Header.jsx)
-├── Sidebar (Sidebar.jsx)
-└── Main Content
-    ├── Page Components
-    │   ├── Forms
-    │   ├── Tables
-    │   └── Charts
-    └── Common Components
-        ├── Modals
-        ├── Cards
-        └── Alerts
-```
-
-## State Management Flow
-
-```
-Component State
-    ↓
-Service Layer
-    ↓
-Mock API/Data
-    ↓
-State Update
-    ↓
-UI Re-render
-```
-
-## Component Structure 
-
-```
-src/
-├── components/           # Reusable UI components
-│   ├── auth/            # Authentication components
-│   │   ├── ProtectedRoute.jsx
-│   │   └── RoleRoute.jsx
-│   ├── common/          # Shared components
-│   │   └── Modal.jsx
-│   ├── departments/     # Department management
-│   │   └── DepartmentForm.jsx
-│   ├── layout/          # Layout components
-│   │   ├── Header.jsx
-│   │   ├── Sidebar.jsx
-│   │   ├── Layout.jsx
-│   │   └── PageHeader.jsx
-│   ├── roles/          # Role management
-│   │   ├── RoleForm.jsx
-│   │   └── RolePermissions.jsx
-│   └── users/          # User management
-│       └── UserForm.jsx
-├── pages/              # Page components
-│   ├── Analytics.jsx
-│   ├── Calendar.jsx
-│   ├── Dashboard.jsx
-│   ├── Departments.jsx
-│   ├── Login.jsx
-│   ├── Profile.jsx
-│   ├── Roles.jsx
-│   └── Users.jsx
-├── services/           # Business logic & API calls
-│   ├── authService.js
-│   ├── departmentService.js
-│   ├── roleService.js
-│   └── userService.js
-└── utils/             # Utility functions
-```
+**Naveen Biswash**
+- 📧 Email: [naveen.biswas.dev@gmail.com](mailto:naveen.biswas.dev@gmail.com)
+- 🐙 GitHub: [naveenbiswas-dev](https://github.com/naveenbiswas-dev)
+- 💼 LinkedIn: [Your Profile Placeholder](https://linkedin.com/in/)
